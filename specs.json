@@ -520,6 +520,7 @@
         "enum" : ["cloud", "siprec"]
 
       },
+      "silence": "boolean",
       "recordingID": "string",
       "siprecServerURL": "string|array",
       "headers": "object"

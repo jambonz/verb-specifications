@@ -131,6 +131,14 @@ test("validate correct verbs", async (t) => {
       }
     },
     {
+      "verb": "config",
+      "record": {
+        "action": "pauseCallRecording",
+        "type": "cloud",
+        "silence": true
+      }
+    },
+    {
       "verb": "dequeue",
       "name": "support",
       "beep": true,
